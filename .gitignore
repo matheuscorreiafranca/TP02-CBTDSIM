@@ -4,5 +4,5 @@
 *.c
 !src/db_bridge.c
 *.dat
-*.idx
+*.idx*
 .env
