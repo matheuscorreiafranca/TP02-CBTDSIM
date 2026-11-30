@@ -1,0 +1,8 @@
+*.exe
+*.dll
+*.o
+*.c
+!src/db_bridge.c
+*.dat
+*.idx
+.env

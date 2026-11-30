@@ -1,0 +1,6 @@
+1|Caderno|12.50|10
+2|Caneta|3.20|50
+3|Borracha|2.00|20
+1|Duplicado|1.00|1
+4||5.00|2
+5|Invalido|abc|2
