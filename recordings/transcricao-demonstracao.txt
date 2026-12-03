@@ -1,0 +1,987 @@
+Erro - Opcao invalida
+Entradas: 99
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Opcao invalida.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Arquivo indexado ainda nao existe
+Entradas: 7
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Arquivo indexado indisponivel: 35
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Banco vazio - Exportar e listar
+Entradas: 6, 7
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Exportados: 0
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID     | NOME                  | PRECO      | ESTOQUE
+Arquivo vazio.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+1 - Importar arquivo sequencial
+Entradas: 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Importados: 3 | Rejeitados: 3
+Produtos cadastrados no banco:
+ID: 1 | Nome: Caderno | Preco: 12.50 | Estoque: 10
+ID: 2 | Nome: Caneta | Preco: 3.20 | Estoque: 50
+ID: 3 | Nome: Borracha | Preco: 2.00 | Estoque: 20
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+1 - Reimportar e evitar duplicatas
+Entradas: 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Importados: 0 | Rejeitados: 6
+Produtos cadastrados no banco:
+ID: 1 | Nome: Caderno | Preco: 12.50 | Estoque: 10
+ID: 2 | Nome: Caneta | Preco: 3.20 | Estoque: 50
+ID: 3 | Nome: Borracha | Preco: 2.00 | Estoque: 20
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+2 - Incluir Teclado
+Entradas: 2, 10, Teclado, 100.00, 5
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Produto incluido.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+3 - Consultar ID 10
+Entradas: 3, 10
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID:
+ID: 10 | Nome: Teclado | Preco: 100.00 | Estoque: 5
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+4 - Alterar ID 10
+Entradas: 4, 10, Teclado Novo, 110.00, 4
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Produto alterado.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+3 - Conferir alteracao
+Entradas: 3, 10
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID:
+ID: 10 | Nome: Teclado Novo | Preco: 110.00 | Estoque: 4
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+5 - Cancelar exclusao
+Entradas: 5, 10, N
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID:
+ID: 10 | Nome: Teclado Novo | Preco: 110.00 | Estoque: 4
+Confirmar exclusao (S/N)?
+Exclusao cancelada.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+5 - Confirmar exclusao
+Entradas: 5, 10, S
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID:
+ID: 10 | Nome: Teclado Novo | Preco: 110.00 | Estoque: 4
+Confirmar exclusao (S/N)?
+Produto excluido.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+3 - Conferir exclusao
+Entradas: 3, 10
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID:
+Produto nao encontrado.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+6 e 7 - Exportar e listar arquivo indexado
+Entradas: 6, 7
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Exportados: 3
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID     | NOME                  | PRECO      | ESTOQUE
+000001 | Caderno               | 00000012.50 | 00000010
+000002 | Caneta                | 00000003.20 | 00000050
+000003 | Borracha              | 00000002.00 | 00000020
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+6 e 7 - Reexportar sem duplicar
+Entradas: 6, 7
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Exportados: 3
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID     | NOME                  | PRECO      | ESTOQUE
+000001 | Caderno               | 00000012.50 | 00000010
+000002 | Caneta                | 00000003.20 | 00000050
+000003 | Borracha              | 00000002.00 | 00000020
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - ID duplicado
+Entradas: 2, 1, Outro, 1.00, 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Erro SQL: ERROR:  duplicate key value violates unique constraint "products_pkey"
+DETAIL:  Key (id)=(1) already exists.
+
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Nome duplicado
+Entradas: 2, 20, Caneta, 1.00, 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Erro SQL: ERROR:  duplicate key value violates unique constraint "products_name_key"
+DETAIL:  Key (name)=(Caneta) already exists.
+
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - ID nao numerico
+Entradas: 2, abc, Teste, 1.00, 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Campos invalidos.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - ID zero
+Entradas: 2, 0, Teste, 1.00, 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Campos invalidos.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Nome vazio
+Entradas: 2, 20, , 1.00, 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Campos invalidos.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Preco nao numerico
+Entradas: 2, 20, Teste, abc, 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Campos invalidos.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Preco negativo
+Entradas: 2, 20, Teste, -1, 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Campos invalidos.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Preco com tres casas decimais
+Entradas: 2, 20, Teste, 1.234, 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Campos invalidos.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Estoque negativo
+Entradas: 2, 20, Teste, 1.00, -1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Campos invalidos.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Estoque fracionado
+Entradas: 2, 20, Teste, 1.00, 1.5
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Campos invalidos.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Consultar ID invalido
+Entradas: 3, abc
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID:
+ID invalido.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Alterar ID inexistente
+Entradas: 4, 99, Teste, 1.00, 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID (1 a 999999):
+Nome (ate 60 caracteres):
+Preco (ex: 12.50):
+Estoque (inteiro):
+Produto nao encontrado.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Excluir ID inexistente
+Entradas: 5, 99
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID:
+Produto nao encontrado.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Excluir ID invalido
+Entradas: 5, abc
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+ID:
+ID invalido.
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Arquivo sequencial ausente
+Entradas: 1
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Erro ao abrir arquivo sequencial: 35
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - Criacao do arquivo indexado bloqueada
+Entradas: 6
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Erro ao criar arquivo indexado: 30
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+
+
+Erro - PostgreSQL indisponivel
+Entradas: 
+Erro SQL: timeout expired
+
+Falha de conexao com PostgreSQL.
+
+
+Erro - Configuracao de conexao ausente
+Entradas: 
+Erro SQL: Defina PG_CONNINFO para conectar ao PostgreSQL
+Falha de conexao com PostgreSQL.
+
+
+Encerrar normalmente
+Entradas: 
+ 
+===== GERENCIAMENTO DE PRODUTOS =====
+1 Importar arquivo sequencial
+2 Incluir produto
+3 Consultar por ID
+4 Alterar produto
+5 Excluir produto
+6 Exportar arquivo indexado
+7 Listar arquivo indexado
+8 Encerrar
+Opcao:
+Sistema encerrado.
+

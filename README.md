@@ -23,6 +23,13 @@ A tabela é criada automaticamente ao iniciar. O script SQL permite criá-la pre
 
 ## Uso e demonstração
 
+
+### Apresentação no OpenCobolIDE 4.7.6
+
+O OpenCobolIDE compila um arquivo principal por vez. Para usar F8/F5 com a ponte PostgreSQL, execute `./scripts/build-ide.ps1` uma vez para criar `ide/libdbbridge.a`. Na aba **Compiler** das preferências, escolha o GnuCOBOL 3.1.2, marque **Free format**, adicione a pasta absoluta `ide` em **Library search path (-L)** e `dbbridge` em **Libraries (-l)**. Aponte `COB_CONFIG_DIR` e `COB_COPY_DIR` para `share/gnucobol/config` e `share/gnucobol/copy` da mesma instalação; ajuste também `PATH`, `COB_INCLUDE_PATH` e `COB_LIB_PATH` para essa instalação. Na aba **Run**, use a raiz deste projeto como **Working directory**, configure `PG_CONNINFO` e inclua a pasta da `libpq.dll` no `PATH`. Abra `src/products.cob`, pressione F8 para compilar e F5 para executar. O PostgreSQL precisa estar em execução antes de F5.
+
+Se `src/db_bridge.c` mudar, execute `./scripts/build-ide.ps1` novamente e use **Rebuild** na IDE. As preferências do OpenCobolIDE são globais e podem afetar outros programas abertos nele.
+
 Na primeira importação (opção 1), a amostra produz 3 importados e 3 rejeitados. Na reimportação, produz 0 importados e 6 rejeitados. A opção 2 pede ID, nome, preço com ponto decimal e estoque. As opções 3 e 5 pedem ID; a 5 solicita confirmação `S/N`. A opção 4 pede ID e novos dados. A 6 recria `products.idx` a partir do banco; a 7 lista esse arquivo, mesmo que o banco tenha mudado desde a exportação.
 
 Roteiro sugerido ao professor:
@@ -36,6 +43,8 @@ Roteiro sugerido ao professor:
 7. Alterar temporariamente `PG_CONNINFO` para porta indisponível e mostrar o erro de conexão.
 
 ## Testes executáveis
+
+Para gerar o vídeo de demonstração com saídas reais e verificações de cenários normais e erros, instale `python -m pip install pillow imageio imageio-ffmpeg` e execute `python scripts/record-demo.py` após compilar o projeto. O script cria um banco exclusivo de demonstração no contêiner `tp02-postgres` e uma pasta isolada para os arquivos indexados; o vídeo e a transcrição ficam em `recordings/`. Os bancos de demonstração são preservados para conferência. O vídeo é uma apresentação da saída do programa, não uma captura da interface do OpenCobolIDE.
 
 Use um banco **vazio e exclusivo de testes**: `docker exec tp02-postgres createdb -U products products_test`; configure `PG_CONNINFO` com `dbname=products_test`; execute `./tests/smoke.ps1`. O teste compila os programas, verifica importação/reimportação, inclusão, consulta, alteração, cancelamento e confirmação de exclusão, inexistência, duplicidade, entrada inválida, exportação/reexportação, listagem e busca pela chave alternativa. Para repetir, recrie apenas o banco `products_test`. O teste não apaga dados automaticamente.
 

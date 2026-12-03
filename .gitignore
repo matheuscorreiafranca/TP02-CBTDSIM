@@ -1,8 +1,10 @@
 *.exe
 *.dll
 *.o
+*.a
 *.c
 !src/db_bridge.c
 *.dat
 *.idx*
 .env
+recordings/demo_*/
